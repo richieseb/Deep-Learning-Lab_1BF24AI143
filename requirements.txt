@@ -1,0 +1,10 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+pillow
+# Programs 2 (Hugging Face demo)
+datasets
+huggingface_hub
+# Programs 3, 4, 6 (tested with TensorFlow 2.22 / Keras 3.16)
+tensorflow-cpu
