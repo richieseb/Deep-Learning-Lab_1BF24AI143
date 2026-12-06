@@ -1,0 +1,11 @@
+.cache/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# datasets and pretrained weights (see each program's README for download commands)
+data/
+fsdd/
+CIFAR-10-images/
+weights/
