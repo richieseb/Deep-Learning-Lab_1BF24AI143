@@ -1,7 +1,7 @@
 # Deep-Learning-Lab_1BF24AI143
 
-> **Name:** [Ritsika Lenka] &nbsp;|&nbsp; **USN:** [1BF24AI143] &nbsp;|&nbsp; 
-> **Class** [5C] &nbsp;|&nbsp; 
+> **Name:** Ritsika Lenka &nbsp;|&nbsp; **USN:** 1BF24AI143 &nbsp;|&nbsp; 
+> **Class** 5C &nbsp;|&nbsp; 
 
 ## About this repository
 This repository contains six programs for the Deep Learning lab. Each program is self-contained in its own folder with the code, a README that explains the aim, method, results and limitations, the result tables, and the figures it produces. The programs progress from the basics (gradient descent and optimizers) through convolutional and recurrent networks to transfer learning and explainability, and every program ends with measured results and an honest list of limitations.
