@@ -12,19 +12,19 @@ Everything runs on a single CPU core, so experiments use data subsets and short 
 
 | # | Folder | Topic | Built with | Main finding |
 |---|---|---|---|---|
-| 1 | [`01_optimizers_fashion_mnist`](PROGRAM1) | Batch/stochastic/mini-batch GD; momentum and adaptive optimizers with LR schedules; overfitting, dropout, L2, augmentation, early stopping; plain vs residual MLPs | NumPy | Optimizers and schedules end within noise in test accuracy; regularization reduces overfitting (validation loss) but not accuracy; residual MLPs train better with Adam at 24 blocks |
-| 2 | [`02_cnn_cifar10_numpy_hf`](Program2) | Hugging Face Hub, datasets and model cards; convolution and max-pooling from scratch; kernel size, stride, padding; a basic CIFAR-10 CNN | NumPy, `datasets`, `huggingface_hub` | CNN 57.7% vs MLP 42.6% with 5.8x fewer parameters; stride trades accuracy for compute, kernel size changes little |
-| 3 | [`03_residual_transfer_gradcam`](03_residual_transfer_gradcam) | Residual CNNs, batch norm, augmentation; pretrained MobileNetV2 frozen vs partial fine-tuning; feature maps and Grad-CAM | TensorFlow/Keras | Batch norm and augmentation give the biggest gains for from-scratch nets; frozen pretrained features reach 73.7% vs 51.3% from scratch; fine-tuning adds little |
-| 4 | [`04_text_cnn_ag_news`](04_text_cnn_ag_news) | Multi-kernel 1D CNN vs mean-pooled embedding on AG News; character-word fusion extension for spelling-error robustness with an ablation | TensorFlow/Keras | The CNN does not beat the baseline (89.2% vs 89.6%); fusion gives a small robustness gain at 30% typos (+0.6 to +0.8 points) that typo augmentation matches more cheaply |
-| 5 | [`05_rnn_bptt_spoken_digits`](05_rnn_bptt_spoken_digits) | Basic RNN and BPTT; numerical gradient check; hidden-state visualization; spoken-digit classification from MFCCs | NumPy (+SciPy) | Gradients verified to about 1e-9; RNN 91.6% (96.0% with mean-pooled readout) on the official split, but 75-79% across speakers, below a simple 3-segment baseline (86%) |
-| 6 | [`06_rnn_lstm_gru_sentiment`](06_rnn_lstm_gru_sentiment) | SimpleRNN vs LSTM vs GRU on a memory task; vanishing/exploding gradients; gradient clipping; stacked/bidirectional sentiment models with masking | TensorFlow/Keras | LSTM/GRU beat SimpleRNN on long delays only when the memory gate is initialised to keep information; global-norm clipping rescues training with gradient spikes; deeper sentiment models gave no gain |
+| 1 | [`01_optimizers_fashion_mnist`](PROGRAM 1) | Batch/stochastic/mini-batch GD; momentum and adaptive optimizers with LR schedules; overfitting, dropout, L2, augmentation, early stopping; plain vs residual MLPs | NumPy | Optimizers and schedules end within noise in test accuracy; regularization reduces overfitting (validation loss) but not accuracy; residual MLPs train better with Adam at 24 blocks |
+| 2 | [`02_cnn_cifar10_numpy_hf`](Program 2) | Hugging Face Hub, datasets and model cards; convolution and max-pooling from scratch; kernel size, stride, padding; a basic CIFAR-10 CNN | NumPy, `datasets`, `huggingface_hub` | CNN 57.7% vs MLP 42.6% with 5.8x fewer parameters; stride trades accuracy for compute, kernel size changes little |
+| 3 | [`03_residual_transfer_gradcam`](Program 3) | Residual CNNs, batch norm, augmentation; pretrained MobileNetV2 frozen vs partial fine-tuning; feature maps and Grad-CAM | TensorFlow/Keras | Batch norm and augmentation give the biggest gains for from-scratch nets; frozen pretrained features reach 73.7% vs 51.3% from scratch; fine-tuning adds little |
+| 4 | [`04_text_cnn_ag_news`](Program 4) | Multi-kernel 1D CNN vs mean-pooled embedding on AG News; character-word fusion extension for spelling-error robustness with an ablation | TensorFlow/Keras | The CNN does not beat the baseline (89.2% vs 89.6%); fusion gives a small robustness gain at 30% typos (+0.6 to +0.8 points) that typo augmentation matches more cheaply |
+| 5 | [`05_rnn_bptt_spoken_digits`](Program 5) | Basic RNN and BPTT; numerical gradient check; hidden-state visualization; spoken-digit classification from MFCCs | NumPy (+SciPy) | Gradients verified to about 1e-9; RNN 91.6% (96.0% with mean-pooled readout) on the official split, but 75-79% across speakers, below a simple 3-segment baseline (86%) |
+| 6 | [`06_rnn_lstm_gru_sentiment`](Program 6) | SimpleRNN vs LSTM vs GRU on a memory task; vanishing/exploding gradients; gradient clipping; stacked/bidirectional sentiment models with masking | TensorFlow/Keras | LSTM/GRU beat SimpleRNN on long delays only when the memory gate is initialised to keep information; global-norm clipping rescues training with gradient spikes; deeper sentiment models gave no gain |
 
 Each folder's README has the full tables, figures and the exact command to reproduce its results.
 
 ## Repository layout
 ```
 .
-├── README.md                 this file
+├── README.md                 
 ├── requirements.txt
 ├── .gitignore
 ├── 01_optimizers_fashion_mnist/   (code, README, results_tables.md, figures/)
