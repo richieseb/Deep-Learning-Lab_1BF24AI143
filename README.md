@@ -67,6 +67,3 @@ Program 3 reuses the CIFAR-10 subset cache created by Program 2, so run Program 
 - **Statistics:** most experiments use 1-5 seeds and small test sets, so each folder states which differences are within noise. Several results are negative or modest (for example the CNN not beating the baseline in Program 4, deeper sentiment models in Program 6, fine-tuning in Program 3); they are reported as measured.
 - **Limitations common to all programs:** data subsets and short training because of CPU-only compute; some datasets come from GitHub mirrors rather than the original hosts (for example CIFAR-10 as JPEG images).
 - **Reproducibility:** seeds are fixed in the code; results can still vary slightly across library versions and machines.
-
-## Acknowledgements and tools
-[Add the references your course expects: lecture material, papers (for example Kim 2014 for the multi-kernel text CNN, He et al. 2016 for residual networks, Selvaraju et al. 2017 for Grad-CAM, Pascanu et al. 2013 for gradient clipping), and any tools or AI assistance used, following your course's policy.]
