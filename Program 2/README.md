@@ -1,4 +1,4 @@
-# Program 2: Hugging Face Hub, Convolution & Max-Pooling in NumPy, and a CIFAR-10 CNN
+# Program2: Hugging Face Hub, Convolution & Max-Pooling in NumPy, and a CIFAR-10 CNN
 
 ## Aim
 1. Introduce the Hugging Face Hub: dataset loading and model cards
